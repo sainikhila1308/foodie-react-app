@@ -1,0 +1,151 @@
+:root {
+  --primary: #0077b6;
+  --secondary: #2a9d8f;
+  --accent: #ff6b6b;
+  --background: #fefae0;
+  --text: #023047;
+}
+.hero {
+  height: 80vh;
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #ff6b6b;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+.specials {
+  padding: 60px 40px;
+  text-align: center;
+  background-color: #f4e9dc;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.card {
+  width: 250px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  padding: 0 10px;
+}
+
+.card button {
+  margin: 15px;
+  padding: 10px 20px;
+  background: #2a9d8f;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.footer {
+  background-color: #264653;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer h2 {
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.card{
+  width: 250px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover{
+  transform: translateY(-10px);
+}
+@media(max-width: 768px){
+  nav{
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 15px;
+  }
+  ul{
+    flex-direction: row;
+    gap: 15px;
+  }
+  .cards{
+    flex-direction: column;
+    align-items: center;
+
+
+  }
+  .card{
+    width: 90%;
+  }
+  .hero h1{
+    font-size: 30px;
+
+  }
+  .hero p{
+    font-size: 16px;
+  }
+}
+.cart-section{
+  margin-top: 40px;
+  text-align: left;
+  color: #0077b6;
+}
+.cart-section ul{
+  list-style: disc;
+  display: block;
+  padding-left: 20px;
+}
+.cart-section li{
+  color: #333;
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+html{
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,25 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--primary);
+    
+}
+nav h2{
+    color: white;
+
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 23px;
+}
+li{
+    color: white;
+    cursor: pointer;
+}
+li:hover{
+    color: var(--accent);
+
+}
